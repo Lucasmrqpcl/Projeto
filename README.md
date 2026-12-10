@@ -1,28 +1,24 @@
-🚀 CRUD Full Stack - Sistema de Gerenciamento
-Este projeto é uma aplicação Full Stack desenvolvida para demonstrar habilidades em integração de sistemas, manipulação de APIs e persistência de dados.
-A aplicação permite realizar operações completas de criação, leitura, atualização e deleção (CRUD),com um fluxo estruturado entre o frontend e o backend.
+# 🚀 Full-Stack CRUD - Management System
 
-🛠️ Tecnologias Utilizadas
-Frontend: React / Next.js (Interface responsiva e dinâmica)
+This project is a Full-Stack application developed to demonstrate skills in system integration, API handling, and data persistence. The application supports complete create, read, update, and delete (CRUD) operations through a structured flow between the front end and back end.
 
-Backend: Node.js (API REST estruturada)
+## 🛠️ Technologies Used
 
-Linguagem: JavaScript / TypeScript
+- **Front end:** React / Next.js (responsive and dynamic interface)
+- **Back end:** Node.js (structured REST API)
+- **Language:** JavaScript / TypeScript
+- **Package management:** NPM
 
-Gerenciamento de Pacotes: NPM
+## 📋 Features
 
-📋 Funcionalidades
-Autenticação: Sistema de login para acesso seguro às funcionalidades.
+- **Authentication:** Login system for secure access to the features.
+- **Data management:** Intuitive interface for manipulating records in real time.
+- **Integration:** Back end and front end connected through asynchronous requests.
 
-Gerenciamento de Dados: Interface intuitiva para manipular registros em tempo real.
+## 📂 Project Structure
 
-Integração: Backend e Frontend conectados via requisições assíncronas.
+The repository is organized to clearly separate responsibilities:
 
-📂 Estrutura do Projeto
-O repositório está organizado de forma a separar claramente as responsabilidades:
-
-/frontend: Código relacionado à interface do usuário.
-
-/backend-aula: Lógica do servidor, rotas e conexão com banco de dados.
-
-/crud-login-app: Módulo específico de autenticação.
+- `/frontend`: User-interface code.
+- `/backend-aula`: Server logic, routes, and database connection.
+- `/crud-login-app`: Authentication module.
